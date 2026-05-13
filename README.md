@@ -1,70 +1,48 @@
-# Getting Started with Create React App
+# KayFood — Fresh Food Delivered To You
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive food delivery landing page built with **React**. It showcases a sticky header with navigation, a hero banner, an interactive image gallery with hover tooltips, and a footer with social links — all styled from a single CSS file.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Sticky Header** — stays visible on scroll with an animated underline nav
+- **Hero Banner** — warm gradient background with a headline and two call-to-action buttons
+- **Image Gallery** — 4-column grid of food photos; hover reveals the dish name via a tooltip overlay
+- **Reusable Button** — single component that renders either a `primary` or `secondary` style via props
+- **Footer** — copyright notice and social media icon links (Instagram, X, LinkedIn)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Components
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### `App.js`
+The root component. Defines the gallery image URLs and the banner content (title, body text, button labels) as props, then passes them down to the relevant child components.
 
-### `npm run build`
+### `Header`
+Displays the KayFood logo and the main navigation links: Home, Menu, About, and Contact. Sticky-positioned so it remains at the top of the viewport on scroll.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### `Banner`
+Hero section with a title, descriptive paragraph, and two buttons. 
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### `Button`
+Reusable button component. Uses the `props` object (not destructured) to read its configuration
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### `Gallery`
+Renders a 4-column image grid from the `images` array passed by `App`. Uses `.map()` to create each card. A `foodNames` array is defined internally and displayed as a tooltip on hover.
 
-### `npm run eject`
+### `Footer`
+Displays the copyright line and social media icon links (Font Awesome icons). Laid out as a horizontal flex row.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Technologies Used
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- [React 18](https://react.dev/) — component-based UI
+- [Create React App](https://create-react-app.dev/) — project scaffolding
+- [Font Awesome](https://fontawesome.com/) — social media icons (CDN)
+- [Google Fonts](https://fonts.google.com/) — Playfair Display & Inter
+- [Unsplash](https://unsplash.com/) — food photography
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
