@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/kayfoods/static/css/main.99b3e9cb.css",
+    "main.js": "/kayfoods/static/js/main.29667809.js",
+    "static/media/Kay-logo.png": "/kayfoods/static/media/Kay-logo.a903a7e40932ec6f8749.png",
+    "index.html": "/kayfoods/index.html",
+    "main.99b3e9cb.css.map": "/kayfoods/static/css/main.99b3e9cb.css.map",
+    "main.29667809.js.map": "/kayfoods/static/js/main.29667809.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.99b3e9cb.css",
+    "static/js/main.29667809.js"
+  ]
+}
